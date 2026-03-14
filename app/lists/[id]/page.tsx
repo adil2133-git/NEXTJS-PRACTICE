@@ -3,7 +3,7 @@
 export default async function UserDetails({
     params,
 }: {
-    params: Promise<{id: number}>
+    params: Promise<{ id: number }>
 }) {
     const id = (await params).id
 
@@ -14,14 +14,14 @@ export default async function UserDetails({
     return (
         <div>
             <h1>User Details</h1>
-        {users.map((user:any) => (
-            <>
-            <p>Name: {user.name}</p>
-            <p>Email: {user.email}</p>
-            <p>Contact: {user.phone}</p>
-            </>
-        ))}
-            
+            {users.map((user: any) => (
+                <>
+                    <p>Name: {user.name}</p>
+                    <p>Email: {user.email}</p>
+                    <p>Contact: {user.phone}</p>
+                </>
+            ))}
+
         </div>
     )
 }

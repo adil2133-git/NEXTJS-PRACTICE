@@ -10,7 +10,7 @@ export default async function Lists() {
 
     return (
         <ul>
-            {userList.map((user:any) => (
+            {userList.map((user: any) => (
                 <li key={user.id}><Link href={`/lists/${user.id}`}>{user.name}</Link></li>
             ))}
         </ul>
